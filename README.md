@@ -14,7 +14,7 @@
   <a href="https://chat.h4ks.com">IRC</a>
 </p>
 
-<p align="center"><img src="docs/screenshots/kitty.png" alt="kess in a kitty window: glass pieces mid-game against the bot, with a knight's moves lit green and clocks in the corners" width="800"></p>
+<p align="center"><img src="docs/screenshots/kess.webp" alt="kess in a Ghostty window: a quick checkmate with glass pieces, the board swinging around, then the metal and amber sets" width="800"></p>
 
 kess is a chess game for the terminal that draws the board as an image, with
 amber, glass and metal piece sets. You can play the built-in bot, a friend
