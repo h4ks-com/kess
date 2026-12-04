@@ -27,7 +27,7 @@ jobs:
         with:
           components: clippy, rustfmt
       # the sound feature links against alsa on linux
-      - run: sudo apt-get install --yes --no-install-recommends libasound2-dev
+      - run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends libasound2-dev
       - uses: taiki-e/install-action@v2
         with:
           tool: just
@@ -49,7 +49,7 @@ jobs:
           persist-credentials: false
       - uses: dtolnay/rust-toolchain@stable
       - if: runner.os == 'Linux'
-        run: sudo apt-get install --yes --no-install-recommends libasound2-dev
+        run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends libasound2-dev
       - uses: taiki-e/install-action@v2
         with:
           tool: just
@@ -67,7 +67,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: dtolnay/rust-toolchain@stable
-      - run: sudo apt-get install --yes --no-install-recommends libasound2-dev
+      - run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends libasound2-dev
       - uses: taiki-e/install-action@v2
         with:
           tool: just
@@ -83,7 +83,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: dtolnay/rust-toolchain@1.90
-      - run: sudo apt-get install --yes --no-install-recommends libasound2-dev
+      - run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends libasound2-dev
       - uses: Swatinem/rust-cache@v2
         with:
           save-if: ${{ github.ref == 'refs/heads/main' }}
@@ -145,7 +145,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: dtolnay/rust-toolchain@stable
-      - run: sudo apt-get install --yes --no-install-recommends libasound2-dev
+      - run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends libasound2-dev
       - uses: taiki-e/install-action@v2
         with:
           tool: just

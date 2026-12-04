@@ -21,7 +21,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: clippy, rustfmt
-      - run: sudo apt-get install --yes --no-install-recommends libasound2-dev
+      - run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends libasound2-dev
       - uses: astral-sh/setup-uv@v7
       - uses: actions/setup-node@v7
         with:
@@ -59,7 +59,7 @@ jobs:
         with:
           targets: ${{ matrix.target }}
       - if: runner.os == 'Linux'
-        run: sudo apt-get install --yes --no-install-recommends libasound2-dev
+        run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends libasound2-dev
       - uses: Swatinem/rust-cache@v2
         with:
           key: ${{ matrix.target }}
